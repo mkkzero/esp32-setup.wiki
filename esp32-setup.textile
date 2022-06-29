@@ -29,5 +29,3 @@ Put in stable release link into File > References > Settings > Additional Board 
 * Now open Arduino IDE, click Tools > Board > (scroll down) ESP32 Dev Module. If you see a lot of ESP32 boards, you've DONE successfully.
 * Reboot Arduino IDE.
 
-***
-
